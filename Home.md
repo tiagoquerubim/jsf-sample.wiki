@@ -2,4 +2,4 @@
 
 This is a sample project made during the course of Java Server Faces of Alura / Caellum.
 
-_Ps: Still under construction_
+_Ps: Work in progress_
